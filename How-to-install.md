@@ -5,6 +5,7 @@ Before you can install kiwipie, you need to have a few things set up:
 +  A Linux server
     +  Mysql
     +  php5
+    + Apache
 
 ## Setting up the database
 The first thing you need to do is create a database. After logging into your mysql server, create a database for kiwipie.
@@ -20,10 +21,15 @@ The first thing you need to do is create a database. After logging into your mys
 boot.php is an important file in kiwipie. This file sets all global variables used in kiwipie. Boot.php must be placed in two places: the root directory of the web application and the cron directory. Below are the different variables that need to be set and their meanings:
 
 + _SBASE
+    + The location of the compiled smarty template files. This should be a folder in which the apache user can write too. 
 + _KEY
+    + This is for the LTI authentication. The consumer and provider have some predefined relationship via a consumer key and shared secret that are used to sign any messages passed between systems. This variable is the consumer key.
 + _SECRET
+    + This is for the LTI authentication. The consumer and provider have some predefined relationship via a consumer key and shared secret that are used to sign any messages passed between systems. This variable is the secret key.
 + _ROOT_
+    + This is the web address of the application index. For example, "http://www.myserver.com"
 + _BASE
+    + This is the local path to the application folder. This will most likely be "/var/www/" or "/var/www/html". 
 + _DBHOST
 + _DBUSER
 + _DBPASS
@@ -32,4 +38,6 @@ boot.php is an important file in kiwipie. This file sets all global variables us
 + _MNETURL
 + _BOOKURL
 + $rss->cache_dir
+
+##Setting up your cron jobs
 
