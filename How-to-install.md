@@ -6,3 +6,7 @@ Before you can install kiwipie, you need to have a few things set up:
     +  Mysql
     +  php5
 
+## Setting up the database
+The first thing you need to do is create a database. After logging into your mysql server, create a database for kiwipie. 
+    create database kiwipie;
+ 
