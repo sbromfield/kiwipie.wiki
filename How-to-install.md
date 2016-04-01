@@ -50,4 +50,14 @@ boot.php is an important file in kiwipie. This file sets all global variables us
     + This option sets the folder in which the rss feeds from roomview will be cached. If you run the kiwipie cron jobs as a non root user, be sure that user can write to this folder.
 
 ##Setting up your cron jobs
+Kiwipie uses cron jobs to import videos into the database. A cron job must be set up to run the xml2.php file in the cron folder.
 
+To add a cron job to run as root you can execute the following command.
+
+``sudo crontab -e``
+
+Below is an example of a cron job that's run as root at the start of every hour.
+
+``
+00 * * * * /usr/bin/php /var/www/html/cron/xml.php
+``
