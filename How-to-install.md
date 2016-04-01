@@ -31,13 +31,23 @@ boot.php is an important file in kiwipie. This file sets all global variables us
 + _BASE
     + This is the local path to the application folder. This will most likely be "/var/www/" or "/var/www/html". 
 + _DBHOST
+    +This is the host location of the mysql server.
 + _DBUSER
+    + This is the database user which is needed to get access to the database that runs kiwipie.
 + _DBPASS
+    + This is the database password needed to get access to the database.
 + _DBNAME
+    + The name of the database to be used for kiwipie.
 + _NETURL
+    + The RTMP address for your wowza videos. For example 
+``rtmp://[wowza-address]:1935/vod/_definst_/``
 + _MNETURL
+    + The HLS url for your wowza videos. For example,
+``http://[wowza-address]:1935/vod/_definst_/`` 
 + _BOOKURL
+    + The root web address of where all your video thumbnails are stored. 
 + $rss->cache_dir
+    + This option sets the folder in which the rss feeds from roomview will be cached. If you run the kiwipie cron jobs as a non root user, be sure that user can write to this folder.
 
 ##Setting up your cron jobs
 
