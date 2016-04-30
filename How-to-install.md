@@ -61,3 +61,4 @@ Below is an example of a cron job that's run as root at the start of every hour.
 ``
 00 * * * * /usr/bin/php /var/www/html/cron/xml.php
 ``
+[Next Step: Setting up the LTI](https://github.com/sbromfield/kiwipie/wiki/Setting-up-the-LTI)
